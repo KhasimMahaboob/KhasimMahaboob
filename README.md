@@ -140,7 +140,7 @@ My goal is to develop the practical skills required to build, deploy, monitor, t
 ## 📫 Connect With Me
 
 - **GitHub:** [KhasimMahaboob](https://github.com/KhasimMahaboob)
-- **LinkedIn:** [Shaik Khasim Mahaboob](https://www.linkedin.com/in/shaik-khasim-mahaboob/)
+- **LinkedIn:** [Shaik Khasim Mahaboob](https://www.linkedin.com/in/shaik-khasim-mahaboob-687b9137b/)
 - **Email:** shaikkhasimmahaboob@gmail.com
 
 ---
